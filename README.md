@@ -76,6 +76,10 @@ Without it, every session is a blank slate. With it, Claude Code has a long-term
 - **SQLite performance tuning** - WAL mode, 64MB cache, `PRAGMA synchronous=NORMAL`, `PRAGMA temp_store=MEMORY`
 - **364 tests across 12 modules** - CI runs on Python 3.8, 3.11, and 3.12 with ruff linting
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/erebusenigma-context-memory).
+
 ## Architecture
 
 ```
